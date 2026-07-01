@@ -1,0 +1,23 @@
+# Whisper Medical LoRA Pipeline — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Deep learning
+torch>=2.1.0
+numpy>=1.24.0
+
+# HuggingFace ecosystem
+transformers>=4.46.0      # eval_strategy kwarg requires >= 4.46
+datasets>=2.18.0
+huggingface_hub>=0.22.0
+peft>=0.10.0
+evaluate>=0.4.0
+
+# Audio I/O
+soundfile>=0.12.1
+librosa>=0.10.0           # only used if audio needs resampling
+
+# Metrics
+jiwer>=3.0.0              # backend for evaluate's "wer" metric
+
+# Logging / monitoring
+tensorboard>=2.14.0
